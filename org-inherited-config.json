@@ -8,7 +8,7 @@
 	"onboarding": true,
 	// sets the expected autodetected value as a fallback (should follow .editorconfig)
 	"onboardingConfig": {
-		"extends": ["local>mestriga-org/renovate-presets"]
+		"extends": "local>mestriga-org/renovate-presets"
 	},
 	// set config file location
 	"onboardingConfigFileName": ".github/renovate.json",
